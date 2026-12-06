@@ -1,0 +1,17 @@
+transformers
+accelerate
+peft
+trl
+datasets
+
+sentence-transformers
+pymupdf
+numpy
+pandas
+
+mcp[cli]
+requests
+
+jupyter
+ipykernel
+matplotlib

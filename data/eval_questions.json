@@ -1,0 +1,325 @@
+[
+ {
+  "id": 1,
+  "lecture": 7,
+  "group": "book",
+  "question": "Does logistic regression have a closed-form solution? How is it trained?",
+  "keywords": [
+   [
+    "not have a closed",
+    "no closed",
+    "no known closed",
+    "doesn't have a closed",
+    "there is no closed",
+    "isn't a closed",
+    "is not a closed"
+   ],
+   [
+    "gradient descent",
+    "iterative",
+    "optimization algorithm"
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "lecture": 11,
+  "group": "book",
+  "question": "What is the difference between bagging and pasting?",
+  "keywords": [
+   [
+    "with replacement"
+   ],
+   [
+    "without replacement"
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "lecture": 7,
+  "group": "book",
+  "question": "What is the logit in logistic regression?",
+  "keywords": [
+   [
+    "log odds",
+    "log of the odds",
+    "inverse of the logistic",
+    "log(p / (1 p))",
+    "log(p/(1 p))"
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "lecture": 11,
+  "group": "book",
+  "question": "What is the difference between hard voting and soft voting?",
+  "keywords": [
+   [
+    "most votes",
+    "majority",
+    "most common"
+   ],
+   [
+    "probabilit"
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "lecture": 3,
+  "group": "book",
+  "question": "When would you use MAE instead of RMSE?",
+  "keywords": [
+   [
+    "outlier"
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "lecture": 3,
+  "group": "book",
+  "question": "How is standardization different from min-max scaling?",
+  "keywords": [
+   [
+    "mean"
+   ],
+   [
+    "standard deviation"
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "lecture": 11,
+  "group": "book",
+  "question": "What is the general idea of boosting?",
+  "keywords": [
+   [
+    "sequential",
+    "predecessor",
+    "previous",
+    "one after another",
+    "in sequence"
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "lecture": 11,
+  "group": "book",
+  "question": "In Gradient Boosting, what is each new predictor fit to?",
+  "keywords": [
+   [
+    "residual"
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "lecture": 7,
+  "group": "course",
+  "question": "Which dataset does the logistic regression lecture use to show decision boundaries?",
+  "keywords": [
+   [
+    "iris"
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "lecture": 7,
+  "group": "course",
+  "question": "Which single feature does the logistic regression lecture use to detect Iris virginica?",
+  "keywords": [
+   [
+    "petal width"
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "lecture": 3,
+  "group": "course",
+  "question": "What example data does the ML project lecture use to explain min-max scaling?",
+  "keywords": [
+   [
+    "16"
+   ],
+   [
+    "22"
+   ],
+   [
+    "34"
+   ]
+  ]
+ },
+ {
+  "id": 12,
+  "lecture": 3,
+  "group": "course",
+  "question": "Which dataset does the end-to-end ML project lecture use?",
+  "keywords": [
+   [
+    "california"
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "lecture": 3,
+  "group": "course",
+  "question": "In the ML project lecture's RMSE example, what is the prediction error for the first district?",
+  "keywords": [
+   [
+    "2,000",
+    "2000",
+    "2 000"
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "lecture": 3,
+  "group": "course",
+  "question": "In the feature scaling example, what range do the other values get crushed into if one district's median income is 100 by mistake?",
+  "keywords": [
+   [
+    "0.15"
+   ]
+  ]
+ },
+ {
+  "id": 15,
+  "lecture": 11,
+  "group": "course",
+  "question": "In the ensemble lecture's voting example, what accuracy do hard voting and soft voting reach?",
+  "keywords": [
+   [
+    "0.904",
+    "90.4"
+   ],
+   [
+    "0.912",
+    "91.2"
+   ]
+  ]
+ },
+ {
+  "id": 16,
+  "lecture": 11,
+  "group": "course",
+  "question": "In the bagging example in Scikit-Learn, how many Decision Trees are trained, and on how many instances each?",
+  "keywords": [
+   [
+    "500"
+   ],
+   [
+    "100"
+   ]
+  ]
+ },
+ {
+  "id": 17,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "How fast is the Taalas HC1 chip?",
+  "keywords": [
+   [
+    "17,000",
+    "17000",
+    "17 000",
+    "15,600",
+    "15600"
+   ]
+  ]
+ },
+ {
+  "id": 18,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "In GRPO, what is each answer's reward compared against?",
+  "keywords": [
+   [
+    "average",
+    "group mean",
+    "mean reward"
+   ]
+  ]
+ },
+ {
+  "id": 19,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "According to lecture 15, how much HBM memory does Google's Ironwood TPU (v7) have?",
+  "keywords": [
+   [
+    "192"
+   ]
+  ]
+ },
+ {
+  "id": 20,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "What score does R1-Distill-Qwen-7B get on AIME 2024 according to lecture 15?",
+  "keywords": [
+   [
+    "55.5"
+   ]
+  ]
+ },
+ {
+  "id": 21,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "How many image tokens does LLaVA-1.5 feed to the LLM for a 336 x 336 image?",
+  "keywords": [
+   [
+    "576"
+   ]
+  ]
+ },
+ {
+  "id": 22,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "According to lecture 15, how much KV cache memory does Llama 3 8B need per token?",
+  "keywords": [
+   [
+    "128 kib",
+    "128kib",
+    "128 kb",
+    "128kb"
+   ]
+  ]
+ },
+ {
+  "id": 23,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "How many training examples did LIMA use for instruction tuning?",
+  "keywords": [
+   [
+    "1,000",
+    "1000",
+    "1 000"
+   ]
+  ]
+ },
+ {
+  "id": 24,
+  "lecture": 15,
+  "group": "lec15",
+  "question": "According to lecture 15, MCP turns N x M tool integrations into how many?",
+  "keywords": [
+   [
+    "n + m",
+    "n+m",
+    "n plus m"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Course slides are the instructor's material: keep them local
+data/lectures/*
+!data/lectures/.gitkeep
+
+# Derived from the slides (slide text + embeddings): also local
+data/processed/*
+!data/processed/.gitkeep
+
+# Training runs (model checkpoints are large)
+checkpoints/
+outputs/
+
+# Notebook exports (the PDFs go to Canvas)
+*.html
+
+# Secrets
+.env
